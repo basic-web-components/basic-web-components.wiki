@@ -1,5 +1,5 @@
 If you're interested in creating a web component that others can use, why not take a shot at one of the general-purpose components below and help us complete the collection? If one of these interests you, feel free to run your
-plan/idea/questions by project member [Jan Miksovsky](https://github.com/JanMiksovsky).
+plan/idea/questions by project member [Jan Miksovsky](https://github.com/JanMiksovsky). Please also review the [Contribution Guidelines](https://github.com/basic-web-components/basic-web-components#contributing).
 
 We welcome new ideas. Please keep in mind that our goal is to provide great implementations of the patterns people are already doing — the basic elements of user interface design — not to design or promote user interface innovations. If
 someone invents a great new user interface solution, we probably won't include an implementation of that idea right away until a large number of sites/applications have adopted it (or are interested in adopting it).
