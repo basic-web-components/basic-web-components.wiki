@@ -1,4 +1,4 @@
 Welcome to the basic-web-components wiki!
 
-[[Desired Components]]
-[[User Interface Guidelines]]
+* [[Desired Components]]
+* [[User Interface Guidelines]]
