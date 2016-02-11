@@ -5,4 +5,4 @@ Many of this project's elements are our best attempt to identify a canonical rep
 # Cursor and hover affordances
 
 * Generally speaking, elements that respond to mouse clicks should respond to mouseover, e.g., with `:hover`.
-* Use `cursor: pointer` for interactive elements that perform navigation, or navigation-like actions that replace a substantial portion of the visible page. Other small-scale interactive elements (e.g., a dropdown button in a combo box) can leave the cursor as the browser default.
+* Use `cursor: pointer` for interactive elements that perform navigation, or navigation-like actions that replace a substantial portion of the visible page. Other small-scale interactive elements (e.g., a dropdown button in a combo box) can leave the cursor as the browser default (typically the arrow cursor). The question of when to use the pointer (hand) cursor requires judgment. See this [issue](https://github.com/basic-web-components/basic-web-components/pull/18) for more discussion.
