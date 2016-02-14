@@ -257,3 +257,5 @@ These patterns have been used in some popular production applications, but have 
   a set of existing tags.
 * Text condenser.
   Switches to a condensed font when necessary to squeeze in more text.
+* Split slider (needs a better name).
+  A slider that is split into two areas along the orientation of the slider (i.e. a horizontal slider is split into upper and lower parts) where clicking and dragging in one of the areas moves the knob absolutely (i.e. the knob stays under the mouse cursor) and clicking and dragging in the other area moves the knob relatively to the cursor (with a ration cursor movement/knob movement > 1) to allow more fine grained control. For reference see for example the sliders to adjust the brush size in the GIMP.
