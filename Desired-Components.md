@@ -205,15 +205,6 @@ These patterns are in widespread use, and hence the most likely candidates for i
 * Star rating.
   Lets the user rate something (a restaurant, product, etc.) using the
   conventional star system.
-* Tab strip.
-  A set of tab buttons, typically used to navigate among tabbed pages presenting
-  different content, but which can also be used, for example, to apply one of a
-  set of filters to a results list.
-* Tab.
-  A tabbed page which can be hosted in a set of tabs.
-* Tabs.
-  A set of pages which can be navigated by a set of tab buttons across the top.
-  Uses basic-modes to actually handle determining which child element is shown.
 * Text box with button.
   A control with a content area (usually some form of text box) and an
   associated button (“Go”, “Submit”, etc.).
