@@ -52,8 +52,6 @@ These patterns are in widespread use, and hence the most likely candidates for i
 * Closable panel.
   Shows information (e.g., a warning, or the result of a completed operation)
   that can be dismissed to remove the panel from the visible page.
-* Collapsible panel.
-  A region that can be toggled between collapsed and expanded states.
 * Color wheel.
   Lets the user select a color in a variety of color spaces.
 * Combed text box.
